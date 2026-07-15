@@ -2,3 +2,5 @@ node_modules/
 dist/
 Dockerfile
 package-lock.json
+.env
+
